@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastrar Medicamento - FarmaPet</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- MENU -->
+<header class="header">
+
+  <h1>FarmaPet</h1>
+
+  <button class="menu-btn" id="menuBtn">☰</button>
+
+  <nav class="menu" id="menu">
+
+    <a href="dashboard.html">Dashboard</a>
+    <a href="cadastro-medicamentos.html">Cadastrar</a>
+    <a href="medicamentos.html">Ver Medicamentos</a>
+    <a href="login.html" onclick="logout()">Sair</a>
+
+  </nav>
+
+</header>
+
+<!-- CONTEÚDO -->
+<main class="container">
+
+  <h2>Cadastrar Medicamento</h2>
+
+  <form id="medForm">
+
+    <input type="text" name="nome" placeholder="Nome do medicamento" required>
+
+    <select name="animal">
+      <option value="Cachorro">Cachorro</option>
+      <option value="Gato">Gato</option>
+    </select>
+
+    <input type="number" name="quantidade" placeholder="Quantidade" required>
+
+    <input type="date" name="validade" required>
+
+    <textarea name="descricao" placeholder="Descrição"></textarea>
+
+    <button type="submit">Salvar Medicamento</button>
+
+  </form>
+
+  <hr>
+
+  <h2>Medicamentos cadastrados</h2>
+
+  <!-- AQUI VAI APARECER OS DADOS -->
+  <div id="lista"></div>
+
+</main>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>

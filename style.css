@@ -1,0 +1,50 @@
+.header{
+    background:#1f8b4c;
+    color:white;
+    padding:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:relative;
+  }
+  
+  .menu-btn{
+    font-size:28px;
+    background:none;
+    border:none;
+    color:white;
+    cursor:pointer;
+    display:none;
+  }
+  
+  .menu{
+    display:flex;
+    gap:20px;
+  }
+  
+  .menu a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+  }
+  
+  @media(max-width:768px){
+    .menu-btn{
+      display:block;
+    }
+  
+    .menu{
+      display:none;
+      flex-direction:column;
+      position:absolute;
+      top:60px;
+      right:10px;
+      background:#146837;
+      padding:15px;
+      border-radius:10px;
+    }
+  
+    .menu.show{
+      display:flex;
+    }
+  }
